@@ -1,0 +1,7 @@
+$kind: http-request
+name: http://localhost:8080/greeting?name=kara
+url: http://localhost:8080/greeting?name=kara
+method: GET
+queryParams:
+  name: kara
+order: 1797945003050
